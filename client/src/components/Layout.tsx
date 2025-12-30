@@ -6,9 +6,9 @@ interface LayoutProps {
 
 export function Layout({ children }: LayoutProps) {
   return (
-    <div className="min-h-screen bg-background font-sans text-foreground pb-20 md:pb-0">
+    <div className="min-h-screen bg-background font-sans text-foreground">
       <Navigation />
-      <main className="container mx-auto px-4 py-8 animate-enter">
+      <main className="container mx-auto px-4 py-8 pb-28 md:pb-8 animate-enter">
         {children}
       </main>
     </div>
