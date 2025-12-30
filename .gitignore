@@ -1,6 +1,27 @@
-node_modules
-dist
-.DS_Store
-server/public
-vite.config.ts.*
+# Dependencies
+/node_modules
+/package-lock.json
+
+# Environment variables
+.env
+
+# Build artifacts
+/dist
+/client/dist
+/server/dist
 *.tar.gz
+
+# OS generated files
+.DS_Store
+.env.*.local
+.env.local
+
+# Replit specific files
+.replit
+.local/
+attached_assets/
+server/replit_integrations/
+
+# Editor files
+.vscode/
+*.code-workspace
