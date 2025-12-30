@@ -121,7 +121,12 @@
 
   /* Enhanced Card Hover */
   .card-hover {
-    @apply transition-all duration-300 hover:shadow-elevation-3 hover:-translate-y-1;
+    @apply transition-all duration-300 -translate-y-0;
+    
+    &:hover {
+      box-shadow: var(--shadow-elevation-3);
+      transform: translateY(-4px);
+    }
   }
 
   /* Material Button Styles */
@@ -260,10 +265,20 @@
   }
 
   .hover-elevate {
-    @apply hover:shadow-elevation-3 hover:-translate-y-0.5;
+    @apply transition-all duration-300;
+    
+    &:hover {
+      box-shadow: var(--shadow-elevation-3);
+      transform: translateY(-2px);
+    }
   }
 
   .active-elevate {
-    @apply active:shadow-elevation-1 active:scale-95;
+    @apply transition-all duration-200;
+    
+    &:active {
+      box-shadow: var(--shadow-elevation-1);
+      transform: scale(0.95);
+    }
   }
 }
